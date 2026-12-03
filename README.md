@@ -21,7 +21,7 @@ Run the notebooks in order. Each step produces data used by the next one.
 - Launch sites are close to the coastline (about 0.51 km in the measured example), railways and highways, but far from densely populated areas.
 
 ## Data
-The notebooks download their inputs from the IBM course storage (`dataset_part_1.csv`, `dataset_part_2.csv`, `Spacex.csv`, `spacex_launch_geo.csv`) and from Wikipedia. No data files are stored in this repository.
+The notebooks download their inputs from the IBM course storage (`dataset_part_1.csv`, `dataset_part_2.csv`, `Spacex.csv`, `spacex_launch_geo.csv`) and from [Wikipedia](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches). No data files are stored in this repository.
 
 ## How to run
 ```bash
