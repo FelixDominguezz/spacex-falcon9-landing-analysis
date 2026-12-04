@@ -46,7 +46,7 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
-Notebooks 04 and 05 were written for JupyterLite and begin with `piplite` / `js` cells. Remove those lines to run locally. The SQL notebook creates a local `my_data1.db`, which is ignored by Git. The dashboard needs `dash` and `plotly`.
+Notebooks 04 and 05 were written for JupyterLite and begin with `piplite` / `js` cells. Remove those lines to run locally. The SQL notebook creates a local `my_data1.db`, which is ignored by Git. The dashboard needs `dash` and `plotly`, which are listed in requirements.txt..
 
 ## Stack
 Python · pandas · NumPy · Matplotlib · seaborn · BeautifulSoup · SQLite · Folium · Plotly Dash
