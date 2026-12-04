@@ -23,13 +23,6 @@ The dashboard lets you explore the launch records interactively:
 - **Payload range slider:** restricts the scatter plot to a payload mass range, so you can compare light and heavy payloads.
 - **Scatter plot:** payload mass against landing outcome, colored by booster version.
 
-To run it locally:
-```bash
-cd dashboard
-python spacex-dash-app.py
-```
-Then open http://127.0.0.1:8050 in your browser.
-
 ## Main findings
 - The yearly landing success rate kept rising from 2013 to 2020.
 - In LEO orbits success is related to the number of flights, while in GTO it is not.
