@@ -9,3 +9,5 @@ prettytable
 ipython-sql
 sqlalchemy<2
 jupyter
+ploty
+dash
