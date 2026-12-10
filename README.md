@@ -26,7 +26,7 @@ The dashboard lets you explore the launch records interactively:
 ## Main findings
 - The yearly landing success rate kept rising from 2013 to 2020.
 - In LEO orbits success is related to the number of flights, while in GTO it is not.
-- Launch sites are close to the coastline (about 0.51 km in the measured example), railways and highways, but far from densely populated areas.
+- Launch sites are near the coastline (about 0.86 km away), railways (about 0.83 km from the Closest Railway), and highways (about 0.59 km from Samuel C. Phillips Parkway), but far from densely populated areas: the closest city, Titusville, is more than 22.77 km away.
 
 ## Data
 The notebooks download their inputs from the IBM course storage (`dataset_part_1.csv`, `dataset_part_2.csv`, `Spacex.csv`, `spacex_launch_geo.csv`, `spacex_launch_dash.csv`) and from [Wikipedia](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches).
