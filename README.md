@@ -28,6 +28,14 @@ The dashboard lets you explore the launch records interactively:
 - In LEO orbits success is related to the number of flights, while in GTO it is not.
 - Launch sites are near the coastline (about 0.86 km away), railways (about 0.99 km from the Closest Railway), and highways (about 0.59 km from Samuel C. Phillips Parkway), but far from densely populated areas: the closest city, Titusville, is more than 23.40 km away. These distances were measured from CCAFS SLC-40.
 
+
+## Data Cleaning Note: KSC LC-39A Coordinates
+
+The raw dataset records KSC LC-39A at (28.573255, -80.646895), which is 5.69 km from Launch Complex 39A and points to the general Kennedy Space Center area instead. Before generating the Folium maps and calculating proximity distances, the coordinates are updated to the pad's actual location:
+```python
+spacex_df.loc[spacex_df['Launch Site'] == 'KSC LC-39A', ['Lat', 'Long']] = [28.608227, -80.604282]
+```
+
 ## Data
 The notebooks download their inputs from the IBM course storage (`dataset_part_1.csv`, `dataset_part_2.csv`, `Spacex.csv`, `spacex_launch_geo.csv`, `spacex_launch_dash.csv`) and from [Wikipedia](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches).
 
